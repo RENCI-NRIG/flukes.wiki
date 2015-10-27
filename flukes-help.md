@@ -30,7 +30,7 @@ Flukes uses ORCA native interfaces and resource descriptions. ORCA natively allo
 * Allows the user to specify custom boot images (filesystem, kernel, ramdisk) to be installed into provisioned resources
 * Allows post-boot script templates (see section below)
 * Allows the user to specify functional dependencies between nodes (node A depends on node B == node B must boot before node A).
-* Slice modification - once the slice is created its topology can be continuously modified to suit experimenter needs.
+* Slice modification - once the slice is created its topology can be continuously modified to suit experimenter needs by adding and removing links and nodes. 
 
 # Using Flukes
 
@@ -68,6 +68,7 @@ At a minimum you need to customize the following properties:
 * Location of the JKS file with user credentials (user.keystore), or locations of certificate (user.certfile) and private key (user.certkeyfile) files.
 
 ## Flukes GUI 
+
 Flukes GUI opens with several tabs:
 
 * Resources pane - for inspecting available resources
@@ -129,7 +130,7 @@ Simple example:
 	echo node1 > /etc/hostname
 	
 
-For added convenience, the post boot scripts can be templated for substitution of parameters like node, link names, ip addresses etc and processed by Orca's Velocity template engine. Read [wiki:velocity-templates more here] on how to create boot-script templates.
+For added convenience, the post boot scripts can be templated for substitution of parameters like node, link names, ip addresses etc and processed by Orca's Velocity template engine. Read [more here](https://github.com/RENCI-NRIG/orca5/wiki/velocity-templates) and [here](http://www.exogeni.net/2013/06/example-postboot-scripts-for-creating-hostnames-and-name-resolution/) on how to effectively use post-boot script templates.
 
 ## Links
 
