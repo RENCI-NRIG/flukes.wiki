@@ -18,9 +18,7 @@ Flukes will ask for permission to access the filesystem, which you should grant.
 	
 	SHA1: 3D 24 35 3E 57 72 C0 0C 40 B9 C6 4F B2 ED 62 C2 87 91 0C A8
 	MD5: 83 08 1C D4 C8 75 DB C4 36 21 B9 B2 92 98 D6 E0
-	
 
-[[Image(FLUKES-screenshot.png, 35%)]]
 
 # Advantages of using Flukes
 
@@ -32,6 +30,7 @@ Flukes uses ORCA native interfaces and resource descriptions. ORCA natively allo
 * Allows the user to specify custom boot images (filesystem, kernel, ramdisk) to be installed into provisioned resources
 * Allows post-boot script templates (see section below)
 * Allows the user to specify functional dependencies between nodes (node A depends on node B == node B must boot before node A).
+* Slice modification - once the slice is created its topology can be continuously modified to suit experimenter needs.
 
 # Using Flukes
 
